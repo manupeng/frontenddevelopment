@@ -1,0 +1,30 @@
+/*
+* type selector: we use the name of an element to select 
+* all of the same type elements
+*/
+p{
+    background-color: rgb(81, 81, 221);
+    border: 6px;
+    border-style: solid;
+    /*By default, width and height properties define the size of the content box*/
+    width: fit-content;
+    height: fit-content;
+    /*Controls the space between the border and the content box*/
+    /**Se usa para controlar el espacio entre los bordes y el contenido*/
+    padding: 90px;
+    padding-top: 2;
+    /**Es para controlar el espacio entre este elemento con otros*/
+    margin: 20px;
+}
+
+h2{
+    text-align: center;
+    text-shadow: 5px;
+    border: 6px;
+    border-style: solid;
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    margin: auto;
+    background-color: aquamarine;
+}
