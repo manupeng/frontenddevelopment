@@ -1,14 +1,29 @@
 *{
-    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-family: fantasy;
 }
-
+html{
+    border: 2px solid rgb(0, 16, 2);
+}
+body{
+    border: 2px dashed rgb(0, 16, 2);
+    /* width: 100%; */
+}
 header{
+    border: 2px dashed rgb(0, 16, 2);
     text-align: center;
     font-size: large;
+    background-color: bisque;
 }
 
 .small-profile-img{
-    border: 3px;
+    border: 3px dashed  rgb(0, 16, 2);
     border-radius: 50%;
+    width: 20%;
+}
+
+.about-me-column-2{
+
+    width: 40%;
+    
 }
 
