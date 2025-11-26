@@ -21,8 +21,11 @@
     </header>
     <main>
         <section>
+            <!-- There are inline elements and block elements in HTML, 
+             each block element always start with a new line, but inline 
+             elements flow with the content like water in a river-->
             <h1>About me</h1>
-            <div>
+            <div class="about-me-column-2" id="about-me-column-21">
                 <p>
                     Hi, I’m a space traveler, spaceship engineer, and software developer. I explore new worlds, build
                     the
@@ -31,16 +34,100 @@
                     thrive at the intersection of adventure, engineering, and imagination.
                 </p>
                 <p>
-                    Beyond the stars, I’m passionate about solving complex problems with creativity and precision. I
+                    <b>Beyond the stars</b>, I’m passionate about solving complex problems with creativity and
+                    precision. I
                     love turning ambitious ideas into reality—whether it’s designing reliable systems for interstellar
                     journeys or developing innovative software that makes life better back on Earth.
                 </p>
             </div>
-            <p class="about-me-column-2">I am an spaceship engineer and space traveller, but also a software
-                developer.......................</p>
-            <img class="about-me-column-2" src="images/myprofile-big.png" alt="">
+            <div class="about-me-column-2" id="about-me-column-22">
+                <!-- <img src="images/myprofile-big.png" alt=""> -->
+            </div>
+        </section>
+        <section id="projects-section" clase="projects-section">
+            <!-- There are inline elements and block elements in HTML, 
+             each block element always start with a new line, but inline 
+             elements flow with the content like water in a river-->
+            <h1>My Projects</h1>
+            <div class="myprojects-column-4 proj1"></div>
+            <div class="myprojects-column-4">
+                <h2><a href="/">Game Development</a></h2>
+            </div>
+            <div class="myprojects-column-4">
+                <h2><a href="/">Space Expeditions</a></h2>
+            </div>
+            <div class="myprojects-column-4">
+                <h2><a>HTML, CSS, Javascript</a></h2>
+            </div>
+            <div class="myprojects-column-4">
+                <h2><a>Artificial Intelligence</a></h2>
+            </div>
+            <div class="myprojects-column-4">
+            </div>
+            <div class="myprojects-column-4">
+                <h2>Java Fundamentals</h2>
+            </div>
+            <div class="myprojects-column-4">
+                <h2>SQL <br> No SQL</h2>
+            </div>
+        </section>
+        <section id="experience-section">
+            <h1>Experiences</h1>
+            <table class="experience-table-style">
+                <tr>
+                    <td>
+                        Space Hunters
+                    </td>
+                    <td>
+                        Biologist
+                    </td>
+                    <td>
+                        from 2040 to 2045 
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Space Wanderer
+                    </td>
+                    <td>
+                        Spaceship engineer
+                    </td>
+                    <td>
+                        from 2046 to 2050
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Infispace
+                    </td>
+                    <td>
+                        Spaceship engineer
+                    </td>
+                    <td>
+                        from 2049 to 2058
+                    </td>
+                </tr>
+            </table>
         </section>
     </main>
+
+    <footer>
+        <div class="footer-content-left">
+            <a href="https://github.com/manupeng/javafundamentalfp1">
+                <img src="images/github-svgrepo-com.svg" alt="" class="footer-icon-style">
+            </a>
+            <a href="https://github.com/manupeng/javafundamentalfp1">
+                <img src="images/linkedin-svgrepo-com.svg" alt="" class="footer-icon-style">
+            </a>
+        </div>
+        <div class="footer-content-right">
+            <a href="/">Home</a>
+            <!-- point to a page in the same application -->
+            <a href="poems.html">About</a>
+            <!-- jump to a specific part of the same page using id -->
+            <a href="#projects-section">My Projects</a>
+        </div>
+    </footer>
 </body>
 
 </html>
